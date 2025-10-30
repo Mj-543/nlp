@@ -1,6 +1,7 @@
 
 # AI Sentiment Analyzer for Indian Product Reviews
-
+AI Sentiment Analyzer for Indian Product Reviews combines VADER (rule-based) and Naive Bayes (machine learning) models to classify customer sentiments.
+It provides accurate polarity detection for Indian product feedback using hybrid NLP techniques.
 ## Complete Setup Guide for Beginners
 
 ### Prerequisites
